@@ -10,38 +10,39 @@
 </head>
 <body>
 
-  <div class="card">
+  <main class="card">
 
-    <div class="image-box">
-      <img src="images/image-header-desktop.jpg" alt="People working together in an office">
-    </div>
+    <picture class="image-box">
+      <source media="(min-width: 900px)" srcset="images/image-header-desktop.jpg">
+      <img src="images/image-header-mobile.jpg" alt="People working together in an office">
+    </picture>
 
     <div class="text-box">
       <h1>Get <span class="purple">insights</span> that help your business grow.</h1>
 
       <p class="description">Discover the benefits of data analytics and make better decisions regarding revenue, customer experience, and overall efficiency.</p>
 
-      <div class="stats">
+      <dl class="stats">
         <div class="stat">
-          <h2>10k+</h2>
-          <p>COMPANIES</p>
+          <dt>Companies</dt>
+          <dd>10k+</dd>
         </div>
         <div class="stat">
-          <h2>314</h2>
-          <p>TEMPLATES</p>
+          <dt>Templates</dt>
+          <dd>314</dd>
         </div>
         <div class="stat">
-          <h2>12M+</h2>
-          <p>QUERIES</p>
+          <dt>Queries</dt>
+          <dd>12M+</dd>
         </div>
-      </div>
+      </dl>
     </div>
 
-  </div>
+  </main>
 
   <footer class="attribution">
     Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
-    Coded by <a href="https://github.com/Precious-67">Akinola Pelumi Precious</a>.
+    Coded by <a href="#">Your Name Here</a>.
   </footer>
 
 </body>
